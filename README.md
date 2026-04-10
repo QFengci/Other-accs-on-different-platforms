@@ -1,2 +1,2 @@
-# Other-accs-on-different-platforms
-These are just my other accounts on different social media platforms.
+# someone teach me how to delete repositories
+how TF do I delete this
